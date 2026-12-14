@@ -1,0 +1,774 @@
+*{margin: 0;padding: 0;box-sizing: border-box;}
+body{background:#0b0b0d; color:white;font-family: Arial,sans-serif;} 
+/*HEADER*/
+header {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #101013;
+}
+logo {color: white
+;font-size: 25px;
+font-weight: blod;
+text-decoration: none;
+letter-spacing: 2px;}
+logo span {color:#ff6b25 ;}
+navbar {display: flex; gap: 35px;}
+navbar a {color: #ddd; text-decoration: none;font-size: 14px; transition: 0.3s;}
+navbar a:hover{color: #ff6b25;}
+nav-btn {background: #ff6b25;color: white;padding: 13px 22px;
+text-decoration: none;border-radius: 4px;font-weight:bold;}
+/*HERO*/
+hero {min-height: 85vh;
+display: flex;
+align-items: center;
+padding: 85px 10%;
+background:linear-gradient(90deg #0b0b0d 25% 
+rgba(11 11 13 0.65)) url("../images/car.jpg")
+center/cover no-repeat;}
+hero-content{max-width: 650px;}
+subtitle{ color: #ff6b25;
+letter-spacing: 5px;
+font-size:13px ;
+margin-bottom: 25px;}
+hero h1 {font-size: 75px;
+line-height: 1.1;
+margin-bottom: 25px;}
+hero h1 span {color: #bbb;}
+description { color: #bbb; line-height: 1.9; max-width: 480px; margin-bottom: 35px;}
+hero-buttons{display: flex; gap: 15px;}
+btn-primary btn-secondary{padding: 15px 25px;text-decoration: none;border-radius: 4px;font-weight: bold;}
+btn-primary {background: #ff6b25;color: white;}
+btn-secondary {border: 1px solid #777; color: white;}
+btn-primary:hover
+nav-btn:hover {background: #e64e0e;}
+/*MOBILE*/
+@media(max-width:768px) {header{padding: 0 5%;}
+navbar {gap: 12px;}
+navbar a {font-size: 11px;}
+nav-btn{display: none;}
+hero{padding: 60px 6%;}
+hero h1{font-size: 48px;}
+}
+hero {
+    display: flex;
+    align-items: center;
+    justify-content: 
+    space-between;
+    gap: 40px;
+}
+hero-image{width: 50%;}
+hero-image img {
+    width: 100%
+    ;height: 420px;
+    object-fit: cover;
+    border-radius: 12px;}
+
+/* ABOUT PAGE */
+
+.about-hero {
+    text-align: center;
+    padding: 100px 10%;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-content h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.about-content h1 span,
+.story-content h2 span,
+.our-values h2 span {
+    color: #ff6b00;
+}
+
+.our-story {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 80px 10%;
+}
+
+.story-image,
+.story-content {
+    flex: 1;
+}
+
+.story-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.story-content {
+    text-align: left;
+}
+
+.our-values {
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.values-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.value-card {
+    flex: 1;
+    padding: 30px;
+    background: #171717;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.value-card h3 {
+    color: #ff6b00;
+    font-size: 30px;
+}
+
+@media (max-width: 768px) {
+    .our-story,
+    .values-container {
+        flex-direction: column;
+    }
+
+    .about-content h1 {
+        font-size: 36px;
+    }
+}
+
+/* HOME PAGE CENTER ALIGNMENT */
+
+.hero {
+    text-align: center;
+}
+
+.hero-content {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-title {
+    text-align: center;
+}
+
+.services {
+    text-align: center;
+}
+
+.services-container {
+    justify-content: center;
+}
+
+.featured-cars {
+    text-align: center;
+}
+
+.cars-container {
+    justify-content: center;
+}
+
+.why-us {
+    text-align: center;
+}
+
+.why-container {
+    justify-content: center;
+}
+/* SERVICES PAGE */
+
+.services-hero {
+    text-align: center;
+    padding: 100px 10%;
+}
+
+.services-hero p:first-child {
+    color: #ff6b00;
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.services-hero h1 {
+    color: #ffffff;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.services-hero h1 span {
+    color: #ff6b00;
+}
+
+.services-hero p:last-child {
+    color: #bdbdbd;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.services-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 10% 100px;
+    text-align: center;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 35px 25px;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+}
+
+.service-card h2 {
+    color: #ff6b00;
+    font-size: 38px;
+}
+
+.service-card h3 {
+    color: #ffffff;
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+.service-card p {
+    color: #bdbdbd;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .services-hero h1 {
+        font-size: 36px;
+    }
+
+    .services-list {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+/* CONTACT PAGE */
+
+.contact-hero {
+    text-align: center;
+    padding: 100px 10% 60px;
+}
+
+.contact-hero > p:first-child {
+    color: #ff6b00;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.contact-hero h1 {
+    color: #ffffff;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.contact-hero h1 span,
+.contact-info h2 span {
+    color: #ff6b00;
+}
+
+.contact-hero > p:last-child {
+    color: #bdbdbd;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px 10% 100px;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    max-width: 500px;
+    padding: 35px;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 15px;
+}
+
+.contact-info {
+    text-align: center;
+}
+
+.contact-info h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-info > p {
+    color: #bdbdbd;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    margin-top: 25px;
+}
+
+.contact-item h3 {
+    color: #ff6b00;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: #ffffff;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background: #242424;
+    border: 1px solid #383838;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    text-align: left;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff6b00;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 15px;
+    background: #ff6b00;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #e65f00;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-hero h1 {
+        font-size: 36px;
+    }
+}
+
+/* =================================
+   APEX DRIVE - HOME PAGE
+================================= */
+
+/* GENERAL */
+
+body {
+    background: #0b0b0b;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero,
+.intro-section,
+.engineering-section,
+.motorsport-section,
+.featured-cars,
+.why-us {
+    text-align: center;
+}
+
+section {
+    overflow: hidden;
+}
+
+.section-label {
+    color: #ff6b00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 8%;
+    background: radial-gradient(circle at center, #242424 0%, #0b0b0b 70%);
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.hero-subtitle {
+    color: #ff6b00;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.15;
+    margin: 25px 0;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: #ff6b00;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #bdbdbd;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.hero-button,
+.section-button {
+    display: inline-block;
+    padding: 15px 32px;
+    background: #ff6b00;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero-button:hover,
+.section-button:hover {
+    background: #ffffff;
+    color: #ff6b00;
+    transform: translateY(-4px);
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 1050px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 15px 50px rgba(255, 107, 0, 0.12);
+}
+
+/* INTRODUCTION */
+
+.intro-section {
+    padding: 110px 12%;
+    background: #111111;
+}
+
+.intro-section h2,
+.engineering-section h2,
+.motorsport-section h2,
+.featured-cars h2,
+.why-us h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.intro-section h2 span,
+.engineering-section h2 span,
+.motorsport-section h2 span,
+.featured-cars h2 span,
+.why-us h2 span {
+    color: #ff6b00;
+}
+
+.intro-section > p:last-child {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #bdbdbd;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* ENGINEERING */
+
+.engineering-section {
+    padding: 120px 12%;
+    background: linear-gradient(135deg, #171717, #0b0b0b);
+}
+
+.engineering-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.engineering-content > p:not(.section-label) {
+    color: #bdbdbd;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+/* MOTORSPORT */
+
+.motorsport-section {
+    padding: 110px 8%;
+    background: #101010;
+}
+
+.motorsport-section > p:not(.section-label) {
+    color: #bdbdbd;
+    max-width: 750px;
+    margin: 0 auto 50px;
+    line-height: 1.9;
+}
+
+.motorsport-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.motorsport-card {
+    flex: 1 1 230px;
+    max-width: 340px;
+    padding: 40px 25px;
+    background: #1b1b1b;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.motorsport-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+}
+
+.motorsport-card h3 {
+    color: #ff6b00;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.motorsport-card p {
+    color: #bdbdbd;
+    line-height: 1.8;
+}
+
+/* FEATURED CARS */
+
+.featured-cars {
+    padding: 110px 8%;
+    background: #0b0b0b;
+}
+
+.cars-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.car-card {
+    flex: 1 1 260px;
+    max-width: 360px;
+    background: #171717;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #292929;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+}
+
+.car-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    color: #ff6b00;
+    font-size: 18px;
+    margin: 22px 10px 12px;
+}
+
+.car-card p {
+    color: #bdbdbd;
+    padding: 0 15px 25px;
+}
+
+/* WHY APEX DRIVE */
+
+.why-us {
+    padding: 110px 8%;
+    background: #151515;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.why-card {
+    flex: 1 1 220px;
+    max-width: 320px;
+    padding: 35px 25px;
+    background: #202020;
+    border-radius: 12px;
+    border-bottom: 3px solid #ff6b00;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-7px);
+}
+
+.why-card h3 {
+    color: #ff6b00;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.why-card p {
+    color: #bdbdbd;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080808;
+    padding: 45px 20px;
+    text-align: center;
+    border-top: 1px solid #252525;
+}
+
+footer .logo {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+footer .logo span {
+    color: #ff6b00;
+}
+
+footer p {
+    color: #888888;
+    font-size: 13px;
+    margin: 10px 0;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero-image img {
+        max-height: 280px;
+    }
+
+    .intro-section,
+    .engineering-section,
+    .motorsport-section,
+    .featured-cars,
+    .why-us {
+        padding: 75px 6%;
+    }
+
+    .motorsport-cards,
+    .cars-container,
+    .why-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .motorsport-card,
+    .car-card,
+    .why-card {
+        width: 100%;
+        max-width: 450px;
+    }
+}
